@@ -1,0 +1,1229 @@
+{
+  "format": "hoiku-food-list",
+  "list_version": "2026-12-draft2",
+  "nursery_id": null,
+  "periods": [
+    {
+      "id": 1,
+      "name": "こっくん期",
+      "months": "5〜6か月",
+      "shape": "すりおろし、ペースト状",
+      "cooking": "煮る、蒸す"
+    },
+    {
+      "id": 2,
+      "name": "もぐもぐ期",
+      "months": "7〜8か月",
+      "shape": "煮てつぶす",
+      "cooking": "煮る、蒸す"
+    },
+    {
+      "id": 3,
+      "name": "かみかみ期（前期）",
+      "months": "9〜11か月",
+      "shape": "粗みじん（1cm角）、粗つぶし、手づかみ（スライス状・スティック状）",
+      "cooking": "焼く、炒める"
+    },
+    {
+      "id": 4,
+      "name": "かみかみ期（後期）",
+      "months": "12〜14か月",
+      "shape": "一口大",
+      "cooking": "揚げる"
+    },
+    {
+      "id": 5,
+      "name": "ぱくぱく期",
+      "months": "15〜18か月",
+      "shape": "食べやすく切る",
+      "cooking": "揚げる"
+    }
+  ],
+  "categories": [
+    {
+      "id": "staple",
+      "name": "主食"
+    },
+    {
+      "id": "season",
+      "name": "味付け"
+    },
+    {
+      "id": "carb",
+      "name": "炭水化物"
+    },
+    {
+      "id": "veg",
+      "name": "野菜"
+    },
+    {
+      "id": "fruit",
+      "name": "果物"
+    },
+    {
+      "id": "seaweed",
+      "name": "海藻類"
+    },
+    {
+      "id": "bean",
+      "name": "豆類"
+    },
+    {
+      "id": "fish",
+      "name": "魚介類"
+    },
+    {
+      "id": "meat",
+      "name": "肉類"
+    },
+    {
+      "id": "egg",
+      "name": "卵"
+    },
+    {
+      "id": "dairy",
+      "name": "乳製品"
+    },
+    {
+      "id": "other",
+      "name": "その他"
+    }
+  ],
+  "foods": [
+    {
+      "id": "st001",
+      "category": "staple",
+      "name": "10〜7倍粥",
+      "period_from": 1,
+      "period_to": 1,
+      "order": 1
+    },
+    {
+      "id": "st002",
+      "category": "staple",
+      "name": "全粥",
+      "period_from": 2,
+      "period_to": 2,
+      "order": 2
+    },
+    {
+      "id": "st003",
+      "category": "staple",
+      "name": "パン粥",
+      "period_from": 2,
+      "period_to": 2,
+      "order": 3
+    },
+    {
+      "id": "st004",
+      "category": "staple",
+      "name": "全粥〜軟飯",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 4
+    },
+    {
+      "id": "st005",
+      "category": "staple",
+      "name": "スティック状に切った食パン",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 5
+    },
+    {
+      "id": "st006",
+      "category": "staple",
+      "name": "軟飯〜ごはん",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 6
+    },
+    {
+      "id": "st007",
+      "category": "staple",
+      "name": "軽くトーストした食パン",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 7
+    },
+    {
+      "id": "se001",
+      "category": "season",
+      "name": "昆布",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 8
+    },
+    {
+      "id": "se002",
+      "category": "season",
+      "name": "かつおぶし",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 9
+    },
+    {
+      "id": "se003",
+      "category": "season",
+      "name": "砂糖",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 10
+    },
+    {
+      "id": "se004",
+      "category": "season",
+      "name": "しょうゆ",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 11
+    },
+    {
+      "id": "se005",
+      "category": "season",
+      "name": "味噌",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 12
+    },
+    {
+      "id": "se006",
+      "category": "season",
+      "name": "塩",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 13
+    },
+    {
+      "id": "se007",
+      "category": "season",
+      "name": "油（サラダ油・バター・ごま油など）",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 14
+    },
+    {
+      "id": "se008",
+      "category": "season",
+      "name": "ケチャップ",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 15
+    },
+    {
+      "id": "se009",
+      "category": "season",
+      "name": "コンソメ",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 16
+    },
+    {
+      "id": "se010",
+      "category": "season",
+      "name": "カレー",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 17
+    },
+    {
+      "id": "se011",
+      "category": "season",
+      "name": "梅干し",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 18
+    },
+    {
+      "id": "se012",
+      "category": "season",
+      "name": "赤しそふりかけ（ゆかり）",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 19
+    },
+    {
+      "id": "se013",
+      "category": "season",
+      "name": "ごま",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 20
+    },
+    {
+      "id": "se014",
+      "category": "season",
+      "name": "ソース類",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 21
+    },
+    {
+      "id": "se015",
+      "category": "season",
+      "name": "鶏がら",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 22
+    },
+    {
+      "id": "se016",
+      "category": "season",
+      "name": "マヨドレ",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 23,
+      "note": "表記のまま。マヨネーズ・ドレッシングのことか要確認"
+    },
+    {
+      "id": "cb001",
+      "category": "carb",
+      "name": "米",
+      "period_from": 1,
+      "period_to": 1,
+      "order": 24
+    },
+    {
+      "id": "cb002",
+      "category": "carb",
+      "name": "うどん",
+      "period_from": 1,
+      "period_to": 1,
+      "order": 25
+    },
+    {
+      "id": "cb003",
+      "category": "carb",
+      "name": "食パン",
+      "period_from": 2,
+      "period_to": 2,
+      "order": 26
+    },
+    {
+      "id": "cb004",
+      "category": "carb",
+      "name": "うどん",
+      "period_from": 2,
+      "period_to": 2,
+      "order": 27
+    },
+    {
+      "id": "cb005",
+      "category": "carb",
+      "name": "そうめん",
+      "period_from": 2,
+      "period_to": 2,
+      "order": 28
+    },
+    {
+      "id": "cb006",
+      "category": "carb",
+      "name": "麩",
+      "period_from": 2,
+      "period_to": 2,
+      "order": 29
+    },
+    {
+      "id": "cb007",
+      "category": "carb",
+      "name": "パスタ",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 30
+    },
+    {
+      "id": "cb008",
+      "category": "carb",
+      "name": "マカロニ",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 31
+    },
+    {
+      "id": "cb009",
+      "category": "carb",
+      "name": "中華麺",
+      "period_from": 4,
+      "period_to": 4,
+      "order": 32
+    },
+    {
+      "id": "cb010",
+      "category": "carb",
+      "name": "ロールパン",
+      "period_from": 4,
+      "period_to": 4,
+      "order": 33
+    },
+    {
+      "id": "vg001",
+      "category": "veg",
+      "name": "人参",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 34
+    },
+    {
+      "id": "vg002",
+      "category": "veg",
+      "name": "玉ねぎ",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 35
+    },
+    {
+      "id": "vg003",
+      "category": "veg",
+      "name": "じゃがいも",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 36
+    },
+    {
+      "id": "vg004",
+      "category": "veg",
+      "name": "さつまいも",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 37
+    },
+    {
+      "id": "vg005",
+      "category": "veg",
+      "name": "かぼちゃ",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 38
+    },
+    {
+      "id": "vg006",
+      "category": "veg",
+      "name": "ブロッコリー",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 39
+    },
+    {
+      "id": "vg007",
+      "category": "veg",
+      "name": "長ネギ",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 40
+    },
+    {
+      "id": "vg008",
+      "category": "veg",
+      "name": "ほうれん草",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 41
+    },
+    {
+      "id": "vg009",
+      "category": "veg",
+      "name": "小松菜",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 42
+    },
+    {
+      "id": "vg010",
+      "category": "veg",
+      "name": "大根",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 43
+    },
+    {
+      "id": "vg011",
+      "category": "veg",
+      "name": "白菜",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 44
+    },
+    {
+      "id": "vg012",
+      "category": "veg",
+      "name": "カリフラワー",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 45
+    },
+    {
+      "id": "vg013",
+      "category": "veg",
+      "name": "キャベツ",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 46
+    },
+    {
+      "id": "vg014",
+      "category": "veg",
+      "name": "かぶ",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 47
+    },
+    {
+      "id": "vg015",
+      "category": "veg",
+      "name": "冬瓜",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 48
+    },
+    {
+      "id": "vg016",
+      "category": "veg",
+      "name": "チンゲン菜",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 49
+    },
+    {
+      "id": "vg017",
+      "category": "veg",
+      "name": "トマト",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 50
+    },
+    {
+      "id": "vg018",
+      "category": "veg",
+      "name": "ピーマン",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 51
+    },
+    {
+      "id": "vg019",
+      "category": "veg",
+      "name": "レタス",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 52
+    },
+    {
+      "id": "vg020",
+      "category": "veg",
+      "name": "トウモロコシ（裏ごし）",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 53
+    },
+    {
+      "id": "vg021",
+      "category": "veg",
+      "name": "なす",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 54
+    },
+    {
+      "id": "vg022",
+      "category": "veg",
+      "name": "きゅうり",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 55
+    },
+    {
+      "id": "vg023",
+      "category": "veg",
+      "name": "にら",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 56
+    },
+    {
+      "id": "vg024",
+      "category": "veg",
+      "name": "モロヘイヤ",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 57
+    },
+    {
+      "id": "vg025",
+      "category": "veg",
+      "name": "もやし",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 58
+    },
+    {
+      "id": "vg026",
+      "category": "veg",
+      "name": "アスパラガス",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 59
+    },
+    {
+      "id": "vg027",
+      "category": "veg",
+      "name": "切干大根",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 60
+    },
+    {
+      "id": "vg028",
+      "category": "veg",
+      "name": "たけのこ水煮",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 61
+    },
+    {
+      "id": "vg029",
+      "category": "veg",
+      "name": "セロリ",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 62
+    },
+    {
+      "id": "vg030",
+      "category": "veg",
+      "name": "里芋",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 63
+    },
+    {
+      "id": "vg031",
+      "category": "veg",
+      "name": "パプリカ",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 64
+    },
+    {
+      "id": "vg032",
+      "category": "veg",
+      "name": "オクラ",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 65
+    },
+    {
+      "id": "vg033",
+      "category": "veg",
+      "name": "レンコン",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 66
+    },
+    {
+      "id": "vg034",
+      "category": "veg",
+      "name": "春菊",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 67
+    },
+    {
+      "id": "vg035",
+      "category": "veg",
+      "name": "生姜",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 68
+    },
+    {
+      "id": "vg036",
+      "category": "veg",
+      "name": "ごぼう",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 69
+    },
+    {
+      "id": "vg037",
+      "category": "veg",
+      "name": "キノコ類",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 70
+    },
+    {
+      "id": "fr001",
+      "category": "fruit",
+      "name": "バナナ",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 71
+    },
+    {
+      "id": "fr002",
+      "category": "fruit",
+      "name": "ミカン",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 72
+    },
+    {
+      "id": "fr003",
+      "category": "fruit",
+      "name": "いちご",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 73
+    },
+    {
+      "id": "fr004",
+      "category": "fruit",
+      "name": "リンゴ",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 74
+    },
+    {
+      "id": "fr005",
+      "category": "fruit",
+      "name": "オレンジ",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 75
+    },
+    {
+      "id": "fr006",
+      "category": "fruit",
+      "name": "梨",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 76
+    },
+    {
+      "id": "fr007",
+      "category": "fruit",
+      "name": "もも",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 77
+    },
+    {
+      "id": "fr008",
+      "category": "fruit",
+      "name": "柿",
+      "period_from": 1,
+      "period_to": 2,
+      "order": 78
+    },
+    {
+      "id": "fr009",
+      "category": "fruit",
+      "name": "ぶどう",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 79
+    },
+    {
+      "id": "fr010",
+      "category": "fruit",
+      "name": "キウイ",
+      "period_from": 5,
+      "period_to": 5,
+      "order": 80,
+      "note": "列の境目が写真では斜め。15〜18か月と読んだが要確認"
+    },
+    {
+      "id": "sw001",
+      "category": "seaweed",
+      "name": "わかめ",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 81
+    },
+    {
+      "id": "sw002",
+      "category": "seaweed",
+      "name": "ひじき",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 82
+    },
+    {
+      "id": "sw003",
+      "category": "seaweed",
+      "name": "のり",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 83
+    },
+    {
+      "id": "sw004",
+      "category": "seaweed",
+      "name": "とろろ昆布",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 84
+    },
+    {
+      "id": "bn001",
+      "category": "bean",
+      "name": "豆腐",
+      "period_from": 1,
+      "period_to": 1,
+      "order": 85
+    },
+    {
+      "id": "bn002",
+      "category": "bean",
+      "name": "豆乳",
+      "period_from": 1,
+      "period_to": 1,
+      "order": 86
+    },
+    {
+      "id": "bn003",
+      "category": "bean",
+      "name": "きな粉",
+      "period_from": 1,
+      "period_to": 1,
+      "order": 87
+    },
+    {
+      "id": "bn004",
+      "category": "bean",
+      "name": "高野豆腐",
+      "period_from": 1,
+      "period_to": 1,
+      "order": 88
+    },
+    {
+      "id": "bn005",
+      "category": "bean",
+      "name": "納豆",
+      "period_from": 2,
+      "period_to": 2,
+      "order": 89
+    },
+    {
+      "id": "bn006",
+      "category": "bean",
+      "name": "大豆水煮",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 90
+    },
+    {
+      "id": "bn007",
+      "category": "bean",
+      "name": "油揚げ",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 91
+    },
+    {
+      "id": "bn008",
+      "category": "bean",
+      "name": "厚揚げ",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 92
+    },
+    {
+      "id": "bn009",
+      "category": "bean",
+      "name": "いんげん",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 93
+    },
+    {
+      "id": "bn010",
+      "category": "bean",
+      "name": "絹さや",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 94
+    },
+    {
+      "id": "bn011",
+      "category": "bean",
+      "name": "枝豆",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 95
+    },
+    {
+      "id": "bn012",
+      "category": "bean",
+      "name": "スナップえんどう",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 96
+    },
+    {
+      "id": "bn013",
+      "category": "bean",
+      "name": "あずき",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 97
+    },
+    {
+      "id": "bn014",
+      "category": "bean",
+      "name": "グリーンピース",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 98
+    },
+    {
+      "id": "bn015",
+      "category": "bean",
+      "name": "そら豆",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 99
+    },
+    {
+      "id": "fs001",
+      "category": "fish",
+      "name": "しらす",
+      "period_from": 1,
+      "period_to": 1,
+      "order": 100
+    },
+    {
+      "id": "fs002",
+      "category": "fish",
+      "name": "白身魚",
+      "period_from": 2,
+      "period_to": 2,
+      "order": 101
+    },
+    {
+      "id": "fs003",
+      "category": "fish",
+      "name": "まだい",
+      "period_from": 2,
+      "period_to": 2,
+      "order": 102
+    },
+    {
+      "id": "fs004",
+      "category": "fish",
+      "name": "タラ",
+      "period_from": 2,
+      "period_to": 2,
+      "order": 103
+    },
+    {
+      "id": "fs005",
+      "category": "fish",
+      "name": "赤魚",
+      "period_from": 2,
+      "period_to": 2,
+      "order": 104
+    },
+    {
+      "id": "fs006",
+      "category": "fish",
+      "name": "かれい",
+      "period_from": 2,
+      "period_to": 2,
+      "order": 105
+    },
+    {
+      "id": "fs007",
+      "category": "fish",
+      "name": "ツナ缶（水煮）",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 106
+    },
+    {
+      "id": "fs008",
+      "category": "fish",
+      "name": "鮭",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 107
+    },
+    {
+      "id": "fs009",
+      "category": "fish",
+      "name": "鯖",
+      "period_from": 5,
+      "period_to": 5,
+      "order": 108
+    },
+    {
+      "id": "fs010",
+      "category": "fish",
+      "name": "さんま",
+      "period_from": 5,
+      "period_to": 5,
+      "order": 109
+    },
+    {
+      "id": "fs011",
+      "category": "fish",
+      "name": "イワシ",
+      "period_from": 5,
+      "period_to": 5,
+      "order": 110
+    },
+    {
+      "id": "fs012",
+      "category": "fish",
+      "name": "あじ",
+      "period_from": 5,
+      "period_to": 5,
+      "order": 111
+    },
+    {
+      "id": "fs013",
+      "category": "fish",
+      "name": "ぶり",
+      "period_from": 5,
+      "period_to": 5,
+      "order": 112
+    },
+    {
+      "id": "fs014",
+      "category": "fish",
+      "name": "竹輪",
+      "period_from": 5,
+      "period_to": 5,
+      "order": 113
+    },
+    {
+      "id": "fs015",
+      "category": "fish",
+      "name": "えび",
+      "period_from": 5,
+      "period_to": 5,
+      "order": 114
+    },
+    {
+      "id": "fs016",
+      "category": "fish",
+      "name": "貝類",
+      "period_from": 5,
+      "period_to": 5,
+      "order": 115
+    },
+    {
+      "id": "fs017",
+      "category": "fish",
+      "name": "かまぼこ",
+      "period_from": 5,
+      "period_to": 5,
+      "order": 116
+    },
+    {
+      "id": "mt001",
+      "category": "meat",
+      "name": "鶏ささみ",
+      "period_from": 2,
+      "period_to": 2,
+      "order": 117
+    },
+    {
+      "id": "mt002",
+      "category": "meat",
+      "name": "鶏むね肉",
+      "period_from": 2,
+      "period_to": 2,
+      "order": 118
+    },
+    {
+      "id": "mt003",
+      "category": "meat",
+      "name": "鶏ひき肉",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 119
+    },
+    {
+      "id": "mt004",
+      "category": "meat",
+      "name": "鶏モモ肉",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 120
+    },
+    {
+      "id": "mt005",
+      "category": "meat",
+      "name": "豚肉",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 121,
+      "note": "11か月頃〜"
+    },
+    {
+      "id": "mt006",
+      "category": "meat",
+      "name": "牛肉",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 122
+    },
+    {
+      "id": "mt007",
+      "category": "meat",
+      "name": "ゼラチン",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 123
+    },
+    {
+      "id": "mt008",
+      "category": "meat",
+      "name": "ウインナー",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 124,
+      "note": "加工肉は塩分と油が多いので少量"
+    },
+    {
+      "id": "mt009",
+      "category": "meat",
+      "name": "ベーコン",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 125,
+      "note": "加工肉は塩分と油が多いので少量"
+    },
+    {
+      "id": "mt010",
+      "category": "meat",
+      "name": "ハム",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 126,
+      "note": "加工肉は塩分と油が多いので少量"
+    },
+    {
+      "id": "eg001",
+      "category": "egg",
+      "name": "卵（ゆで）",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 127,
+      "note": "つなぎとして使うのはOK"
+    },
+    {
+      "id": "eg002",
+      "category": "egg",
+      "name": "卵（全卵の固ゆで）",
+      "period_from": 4,
+      "period_to": 4,
+      "order": 128
+    },
+    {
+      "id": "dy001",
+      "category": "dairy",
+      "name": "チーズ",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 129
+    },
+    {
+      "id": "dy002",
+      "category": "dairy",
+      "name": "バター",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 130
+    },
+    {
+      "id": "dy003",
+      "category": "dairy",
+      "name": "ヨーグルト",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 131
+    },
+    {
+      "id": "dy004",
+      "category": "dairy",
+      "name": "牛乳（調理の材料として使う）",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 132
+    },
+    {
+      "id": "dy005",
+      "category": "dairy",
+      "name": "牛乳（飲料）",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 133
+    },
+    {
+      "id": "dy006",
+      "category": "dairy",
+      "name": "生クリーム",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 134
+    },
+    {
+      "id": "dy007",
+      "category": "dairy",
+      "name": "飲むヨーグルト",
+      "period_from": 4,
+      "period_to": 5,
+      "order": 135
+    },
+    {
+      "id": "ot001",
+      "category": "other",
+      "name": "寒天",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 136
+    },
+    {
+      "id": "ot002",
+      "category": "other",
+      "name": "ホットケーキミックス",
+      "period_from": 3,
+      "period_to": 3,
+      "order": 137
+    },
+    {
+      "id": "ot003",
+      "category": "other",
+      "name": "すりごま",
+      "period_from": 4,
+      "period_to": 4,
+      "order": 138
+    },
+    {
+      "id": "ot004",
+      "category": "other",
+      "name": "春雨",
+      "period_from": 4,
+      "period_to": 4,
+      "order": 139
+    },
+    {
+      "id": "ot005",
+      "category": "other",
+      "name": "こんにゃく",
+      "period_from": 5,
+      "period_to": 5,
+      "order": 140
+    },
+    {
+      "id": "ot006",
+      "category": "other",
+      "name": "黒糖",
+      "period_from": 5,
+      "period_to": 5,
+      "order": 141
+    }
+  ]
+}
